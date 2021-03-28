@@ -12,7 +12,7 @@ import calculate from '../assets/js/calculate.js'
 caculate(scoreArray)
 ```
 
-## Sample Code 1
+## Sample Code 2
 
 calculate.js
 ```
@@ -29,4 +29,23 @@ main.vue
 import calculate from '../assets/js/calculate.js'
 
 caculate.totalScore(scoreArray)
+```
+
+## Sample Code 3
+calculate.js
+```
+export class cal {
+    static totalScore(rules) {
+        let total = 0
+        rules.forEach(rule => total = total + rule.modelKey)
+        return total;
+    }
+}
+```
+
+main.vue
+```
+import { cal } from '../assets/js/calculate.js'
+
+cal.totalScore(scoreArray)
 ```
